@@ -1,19 +1,19 @@
 {
-    "version": "1.67.5",
+    "version": "1.67.6",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/renmy-solutions/renmy/releases/download/v1.67.5/renmy_1.67.5_windows_amd64.zip",
+            "url": "https://github.com/renmy-solutions/renmy/releases/download/v1.67.6/renmy_1.67.6_windows_amd64.zip",
             "bin": [
                 "renmy.exe"
             ],
-            "hash": "2ee598d0d3c58fa5c82c367528397c967b57e710b870201b7cb96b21078d986f"
+            "hash": "11091510d551f3015d6947925a0a5bf5da3c6e75d26d0e19bf5116ac60c5a769"
         },
         "arm64": {
-            "url": "https://github.com/renmy-solutions/renmy/releases/download/v1.67.5/renmy_1.67.5_windows_arm64.zip",
+            "url": "https://github.com/renmy-solutions/renmy/releases/download/v1.67.6/renmy_1.67.6_windows_arm64.zip",
             "bin": [
                 "renmy.exe"
             ],
-            "hash": "b293b150222716566145d686468f543a3a5332a510ea623eed3250c5ac459bf2"
+            "hash": "165bd55aa6da54724f1ccf1b2bfdfc5d8c5188f7ce3af7df59f73091e7bf37b3"
         }
     },
     "homepage": "https://renmy.net",
