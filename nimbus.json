@@ -1,21 +1,21 @@
 {
-    "version": "1.67.7",
+    "version": "1.68.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/renmy-solutions/renmy/releases/download/v1.67.7/nimbus_1.67.7_windows_amd64.zip",
+            "url": "https://github.com/renmy-solutions/renmy/releases/download/v1.68.0/nimbus_1.68.0_windows_amd64.zip",
             "bin": [
                 "renmy.exe",
                 "nimbus.exe"
             ],
-            "hash": "bdd537581b8abd8515f4d410e8307a34c1028c0a87c054c231a4b2ebb2774fbc"
+            "hash": "5afdb903b693e784fa3e455831fe5a62badf5c68eb50575952df2cff52b930d4"
         },
         "arm64": {
-            "url": "https://github.com/renmy-solutions/renmy/releases/download/v1.67.7/nimbus_1.67.7_windows_arm64.zip",
+            "url": "https://github.com/renmy-solutions/renmy/releases/download/v1.68.0/nimbus_1.68.0_windows_arm64.zip",
             "bin": [
                 "renmy.exe",
                 "nimbus.exe"
             ],
-            "hash": "1daba609524351426541ddc76386a9cb92be290c3320d83f4ff5bba54214a5bb"
+            "hash": "c234613099bea61cd56b0eac163b97f52e63e2fcbeba7f9192afed3ffa459325"
         }
     },
     "homepage": "https://renmy.net",
